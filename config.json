@@ -1,0 +1,18 @@
+{
+  "projectName": "WorldRP",
+  "launcherVersion": "1.0.0",
+  "gameVersion": "1.0.0",
+  "gameArchiveUrl": "https://pixeldrain.com/api/file/bKhnSz47?download",
+  "gameArchiveHash": "",
+  "gameExe": "cloudpub/cloudpub.exe",
+  "gameArgs": [],
+  "newsUrl": "file://news.json",
+  "serverStatusUrl": "",
+  "social": {
+    "discord": "https://discord.gg/вашассылка",
+    "telegram": "https://t.me/вашканал",
+    "vk": "https://vk.com/вашагруппа"
+  },
+  "accentColor": "#7C3AED",
+  "splashImage": "banner.png"
+}
