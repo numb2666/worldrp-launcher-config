@@ -1,0 +1,1 @@
+# worldrp-launcher-config
