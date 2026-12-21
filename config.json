@@ -5,13 +5,13 @@
   "gameArchiveUrl": "https://pixeldrain.com/api/file/bKhnSz47?download",
   "gameArchiveHash": "",
   "gameExe": "cloudpub/cloudpub.exe",
-  "gameArgs": [],
+  "gameArgs": ["mtasa://195.18.27.226:22330"],
   "newsUrl": "file://news.json",
-  "serverStatusUrl": "",
+  "serverStatusUrl": "mta://195.18.27.226:22330",
   "social": {
-    "discord": "https://discord.gg/вашассылка",
-    "telegram": "https://t.me/вашканал",
-    "vk": "https://vk.com/вашагруппа"
+    "discord": "https://discord.gg/bawaccwuka",
+    "telegram": "https://t.me/bawwKahan",
+    "vk": "https://vk.com/bawar_pynna"
   },
   "accentColor": "#7C3AED",
   "splashImage": "banner.png"
