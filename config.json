@@ -14,5 +14,6 @@
     "vk": "https://vk.com/bawar_pynna"
   },
   "accentColor": "#7C3AED",
-  "splashImage": "banner.png"
+  "splashImage": "banner.png",
+  "language": "ru"
 }
