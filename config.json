@@ -2,7 +2,11 @@
   "projectName": "WorldRP",
   "launcherVersion": "1.0.0",
   "gameVersion": "1.0.0",
-  "gameArchiveUrl": "https://pixeldrain.com/api/file/vTXCWRF8?download",
+  "gameArchiveUrls": [
+  "https://github.com/numb2666/worldrp-game/releases/download/v1.0.0/WORLDRP_2.7z",
+  "https://github.com/numb2666/worldrp-game/releases/download/v1.0.0/WORLDRP_2.7z.002",
+  "https://github.com/numb2666/worldrp-game/releases/download/v1.0.0/WORLDRP_2.7z.003"
+  ]
   "gameArchiveHash": "",
   "gameExe": "WORLDRP.exe",
   "gameArgs": ["mtasa://195.18.27.226:22330"],
