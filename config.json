@@ -3,9 +3,9 @@
   "launcherVersion": "1.0.0",
   "gameVersion": "1.0.0",
   "gameArchiveUrls": [
-  "https://github.com/numb2666/worldrp-game/releases/download/v1.0.0/WORLDRP_2.7z",
-  "https://github.com/numb2666/worldrp-game/releases/download/v1.0.0/WORLDRP_2.7z.002",
-  "https://github.com/numb2666/worldrp-game/releases/download/v1.0.0/WORLDRP_2.7z.003"
+  "https://github.com/numb2666/worldrp-game/releases/download/v1.0.0/WORLDDRP_2.7z.001",
+  "https://github.com/numb2666/worldrp-game/releases/download/v1.0.0/WORLDDRP_2.7z.002",
+  "https://github.com/numb2666/worldrp-game/releases/download/v1.0.0/WORLDDRP_2.7z.003"
   ]
   "gameArchiveHash": "",
   "gameExe": "WORLDRP.exe",
